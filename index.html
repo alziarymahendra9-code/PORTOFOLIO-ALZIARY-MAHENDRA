@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alziary Mahendra | Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+        }
+        .neon-card {
+            border: 3px solid #0f172a;
+            box-shadow: 8px 8px 0px #3b82f6;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .neon-card:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 12px 12px 0px #0f172a;
+        }
+        .skill-tab.active {
+            background-color: #3b82f6;
+            color: white;
+            border-color: #0f172a;
+            box-shadow: 4px 4px 0px #0f172a;
+        }
+    </style>
+</head>
+<body class="text-slate-900 overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b-2 border-slate-900/10">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold tracking-tight font-heading text-blue-600">
+                AM<span class="text-slate-900">.</span>
+            </div>
+            
+            <!-- Menu Utama (Desktop) -->
+            <div class="hidden md:flex items-center gap-8 font-medium text-sm">
+                <a href="#home" class="nav-link hover:text-blue-600 transition-colors">Home</a>
+                <a href="#about" class="nav-link hover:text-blue-600 transition-colors">About</a>
+                <a href="#skills" class="nav-link hover:text-blue-600 transition-colors">Skills</a>
+                <a href="#projects" class="nav-link hover:text-blue-600 transition-colors">Projects</a>
+                <a href="#contact" class="nav-link hover:text-blue-600 transition-colors">Contact</a>
+            </div>
+
+            <!-- Tombol Kontak -->
+            <a href="#contact" class="hidden md:inline-block px-5 py-2.5 rounded-xl bg-slate-950 text-white font-medium text-sm hover:bg-blue-600 transition-all duration-200 shadow-md">
+                Let's Talk <i class="fa-solid fa-arrow-right text-xs ml-2"></i>
+            </a>
+
+            <!-- Mobile Burger -->
+            <button id="menu-btn" class="md:hidden text-slate-900 p-2 focus:outline-none">
+                <i class="fa-solid fa-bars-staggered text-xl"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden bg-white border-b-2 border-slate-900 p-6 flex flex-col gap-4 md:hidden animate-fadeIn">
+            <a href="#home" class="mobile-link font-medium text-lg">Home</a>
+            <a href="#about" class="mobile-link font-medium text-lg">About</a>
+            <a href="#skills" class="mobile-link font-medium text-lg">Skills</a>
+            <a href="#projects" class="mobile-link font-medium text-lg">Projects</a>
+            <a href="#contact" class="mobile-link font-medium text-lg">Contact</a>
+            <a href="#contact" class="mobile-link text-center py-3 bg-blue-600 text-white font-bold rounded-xl shadow-md">Contact Me</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="min-h-screen pt-32 pb-16 flex items-center justify-center px-6 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+            
+            <!-- Teks Kiri -->
+            <div class="lg:col-span-7 space-y-6 text-left" data-aos="fade-right">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span> Active & Open for Collaboration
+                </div>
+                
+                <h1 class="text-5xl sm:text-6xl font-bold tracking-tight text-slate-950 leading-none">
+                    Hi, I'm <span class="text-blue-600 relative inline-block">Alziary<span class="absolute bottom-1 left-0 w-full h-3 bg-blue-100 -z-10"></span></span> <br>Information Systems Explorer.
+                </h1>
+
+                <p class="text-lg text-slate-600 max-w-xl leading-relaxed">
+                    Saya berfokus pada manajemen data, analisis sistem informasi, dan pengembangan web modern untuk menciptakan efisiensi digital yang berdampak nyata.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#projects" class="px-6 py-3.5 rounded-xl bg-blue-600 text-white font-bold shadow-lg shadow-blue-600/20 hover:bg-slate-950 transition-all duration-300 flex items-center gap-2">
+                        Lihat Proyek <i class="fa-solid fa-arrow-down text-xs"></i>
+                    </a>
+                    <div class="flex items-center gap-4 px-2 text-2xl text-slate-400">
+                        <a href="https://github.com/alziarymahendra9-code" target="_blank" class="hover:text-slate-900 transition-colors"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="hover:text-blue-600 transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/l4xzy.side/" target="_blank" class="hover:text-pink-600 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kanan: Kartu Visual Portofolio -->
+            <div class="lg:col-span-5 flex justify-center" data-aos="fade-left">
+                <div class="neon-card w-full max-w-[360px] bg-white rounded-2xl p-6 space-y-6">
+                    <div class="w-full aspect-[4/5] bg-gradient-to-br from-slate-900 to-indigo-950 rounded-xl flex flex-col justify-between p-5 relative overflow-hidden group">
+                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-blue-500/20 rounded-full blur-xl group-hover:bg-blue-500/40 transition-all duration-500"></div>
+                        
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-white font-bold text-lg">Alziary Mahendra</h3>
+                                <p class="text-blue-400 text-xs font-heading tracking-wide">SYSTEMS & CODE</p>
+                            </div>
+                            <span class="bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[10px] font-bold px-2 py-0.5 rounded-md">ONLINE</span>
+                        </div>
+
+                        <!-- Icon Representasi Tengah -->
+                        <div class="flex justify-center my-auto py-6">
+                           <img src="foto.jpeg" class= "w-30 h-30 rounded-full border-30 border-slate-1000 shadow-lg" alt="FOTO ALZIARY MAHENDRA">
+                           <div class="absolute bottom-30 right-30 w-30 h-30 bg-blue-1000 rounded-full flex items-center justify-center text-white shadow-lg:>
+                                <i class="fa-solid fa-cubes text-white text-4xl text-blue-400:></div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2 border-t border-white/10 pt-4">
+                            <div class="flex justify-between text-[11px] text-slate-400">
+                                <span>Core Tech</span>
+                                <span class="text-white">Python, Web & SQL</span>
+                            </div>
+                            <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-blue-500 h-full w-[85%] rounded-full animate-pulse"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TENTANG SAYA -->
+    <section id="about" class="py-24 bg-white px-6 border-t border-slate-100">
+        <div class="max-w-4xl mx-auto text-center space-y-6" data-aos="fade-up">
+            <h2 class="text-4xl font-bold font-heading text-slate-950">Tentang Saya</h2>
+            <div class="h-1.5 w-16 bg-blue-600 mx-auto rounded-full"></div>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                Sebagai mahasiswa Sistem Informasi, saya antusias mengeksplorasi manajemen infrastruktur data dan pengembangan aplikasi cerdas. Saya senang menyederhanakan alur kerja yang rumit menjadi sebuah sistem digital interaktif yang kokoh.
+            </p>
+        </div>
+    </section>
+
+    <!-- SEKSI KEAHLIAN INTERAKTIF (TABS FUNCTIONAL) -->
+    <section id="skills" class="py-24 bg-slate-50 border-t border-b border-slate-200 px-6">
+        <div class="max-w-4xl mx-auto space-y-12">
+            <div class="text-center space-y-2" data-aos="fade-up">
+                <h2 class="text-4xl font-bold font-heading text-slate-950">Keahlian & Teknologi</h2>
+                <p class="text-slate-500">Klik tab di bawah untuk melihat detail teknologi yang saya gunakan.</p>
+            </div>
+
+            <!-- Tab Kontrol -->
+            <div class="flex flex-wrap justify-center gap-3" data-aos="fade-up">
+                <button onclick="switchSkill('tech')" id="tab-tech" class="skill-tab active px-5 py-2.5 rounded-xl border-2 border-slate-300 font-bold text-sm transition-all">
+                    <i class="fa-solid fa-code mr-2"></i>Tech Stack
+                </button>
+                <button onclick="switchSkill('tools')" id="tab-tools" class="skill-tab px-5 py-2.5 rounded-xl border-2 border-slate-300 bg-white font-bold text-sm text-slate-700 transition-all">
+                    <i class="fa-solid fa-screwdriver-wrench mr-2"></i>Tools & Apps
+                </button>
+            </div>
+
+            <!-- Isi Konten Tab -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="skill-content" data-aos="zoom-in">
+                <!-- Konten dinamis akan di-render oleh JavaScript di bawah -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SEKSI PROYEK DENGAN CAROUSEL/SLIDER BERFUNGSI -->
+    <section id="projects" class="py-24 bg-white px-6">
+        <div class="max-w-5xl mx-auto space-y-12">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div class="space-y-2" data-aos="fade-right">
+                    <h2 class="text-4xl font-bold font-heading text-slate-950">Proyek Unggulan</h2>
+                    <p class="text-slate-500">Geser atau gunakan tombol navigasi untuk melihat portofolio saya.</p>
+                </div>
+                <!-- Tombol Geser Slider -->
+                <div class="flex gap-2" data-aos="fade-left">
+                    <button onclick="moveSlide(-1)" class="w-12 h-12 rounded-xl border-2 border-slate-900 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button onclick="moveSlide(1)" class="w-12 h-12 rounded-xl border-2 border-slate-900 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Kontainer Slider -->
+            <div class="overflow-hidden relative p-2">
+                <div id="project-slider" class="flex gap-6 transition-transform duration-500 ease-in-out" style="transform: translateX(0px);">
+                    
+                    <!-- Proyek 1 -->
+                    <div class="min-w-[280px] sm:min-w-[350px] bg-white border-2 border-slate-900 rounded-2xl overflow-hidden p-5 space-y-4 shadow-[4px_4px_0px_#000]">
+                        <div class="h-44 bg-slate-100 rounded-xl flex items-center justify-center border border-slate-200">
+                            <i class="fa-solid fa-chart-line text-5xl text-blue-500"></i>
+                        </div>
+                        <h4 class="text-xl font-bold font-heading">Data Analytics Dashboard</h4>
+                        <p class="text-xs text-slate-500 line-clamp-2">Aplikasi manajemen visualisasi data untuk melacak performa metrik bisnis secara langsung.</p>
+                        <div class="flex gap-2"><span class="bg-blue-50 text-[10px] font-bold text-blue-600 px-2.5 py-1 rounded-md">Python</span></div>
+                    </div>
+
+                    <!-- Proyek 2 -->
+                    <div class="min-w-[280px] sm:min-w-[350px] bg-white border-2 border-slate-900 rounded-2xl overflow-hidden p-5 space-y-4 shadow-[4px_4px_0px_#000]">
+                        <div class="h-44 bg-slate-100 rounded-xl flex items-center justify-center border border-slate-200">
+                            <i class="fa-solid fa-cart-shopping text-5xl text-indigo-500"></i>
+                        </div>
+                        <h4 class="text-xl font-bold font-heading">E-Commerce Platform</h4>
+                        <p class="text-xs text-slate-500 line-clamp-2">Sistem informasi penjualan online terintegrasi dengan database inventori barang otomatis.</p>
+                        <div class="flex gap-2"><span class="bg-indigo-50 text-[10px] font-bold text-indigo-600 px-2.5 py-1 rounded-md">Fullstack Website</span></div>
+                    </div>
+
+                    <!-- Proyek 3 -->
+                    <div class="min-w-[280px] sm:min-w-[350px] bg-white border-2 border-slate-900 rounded-2xl overflow-hidden p-5 space-y-4 shadow-[4px_4px_0px_#000]">
+                        <div class="h-44 bg-slate-100 rounded-xl flex items-center justify-center border border-slate-200">
+                            <i class="fa-solid fa-network-wired text-5xl text-emerald-500"></i>
+                        </div>
+                        <h4 class="text-xl font-bold font-heading">Automation Database Script</h4>
+                        <p class="text-xs text-slate-500 line-clamp-2">Skrip otomatisasi pencadangan data serta sinkronisasi berkas cloud terjadwal.</p>
+                        <div class="flex gap-2"><span class="bg-emerald-50 text-[10px] font-bold text-emerald-600 px-2.5 py-1 rounded-md">SQL / Bash</span></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULIR KONTAK BERFUNGSI ASLI (Menggunakan Formspree) -->
+    <section id="contact" class="py-24 bg-slate-900 text-white px-6">
+        <div class="max-w-xl mx-auto space-y-8">
+            <div class="text-center space-y-2" data-aos="fade-up">
+                <h2 class="text-4xl font-bold font-heading">Kirim Pesan</h2>
+                <p class="text-slate-400">Isi formulir di bawah, pesan akan langsung masuk ke kotak masuk email saya.</p>
+            </div>
+
+            <!-- Ganti ID 'your_formspree_id' dengan ID Formspree gratisan kamu untuk menerima email asli -->
+            <form action="https://formspree.io/f/your_formspree_id" method="POST" class="space-y-4 text-slate-900" data-aos="fade-up">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-400 mb-2">Nama Lengkap</label>
+                    <input type="text" name="name" required class="w-full px-4 py-3 rounded-xl bg-white border-2 border-transparent focus:border-blue-500 focus:outline-none font-medium text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-400 mb-2">Alamat Email</label>
+                    <input type="email" name="email" required class="w-full px-4 py-3 rounded-xl bg-white border-2 border-transparent focus:border-blue-500 focus:outline-none font-medium text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-400 mb-2">Pesan Anda</label>
+                    <textarea name="message" rows="4" required class="w-full px-4 py-3 rounded-xl bg-white border-2 border-transparent focus:border-blue-500 focus:outline-none font-medium text-sm"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold transition-colors shadow-lg">
+                    <i class="fa-regular fa-paper-plane mr-2"></i> Kirim Pesan Sekarang
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 text-center text-xs text-slate-400 bg-white border-t border-slate-200">
+        &copy; 2026 Alziary Mahendra ALL RIGHTS RESERVED.
+
+    <!-- SCRIPT LOGIKAL UTAMA -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inisialisasi library animasi scroll (AOS)
+        AOS.init({ duration: 800, once: true });
+
+        // 1. Logika Toggle Menu Ringkas (Mobile Hamburger)
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        // 2. Data & Logika Interaktif Pemindahan Tab Keahlian
+        const skillsData = {
+            tech: [
+                { title: 'Python', desc: 'Pemrograman backend & pengolahan data otomatis.', icon: 'fa-brands fa-python text-amber-500' },
+                { title: 'SQL & Database', desc: 'Perancangan arsitektur basis data relasional.', icon: 'fa-solid fa-database text-blue-600' },
+                { title: 'Web Development', desc: 'Membangun antar muka web interaktif (HTML, CSS, JS).', icon: 'fa-solid fa-code text-emerald-500' },
+                { title: 'System Analysis', desc: 'Merancang alur logika diagram sistem informasi.', icon: 'fa-solid fa-diagram-project text-purple-600' }
+            ],
+            tools: [
+                { title: 'Figma', desc: 'Mendesain konsep UI/UX dan mockup kasar aplikasi.', icon: 'fa-brands fa-figma text-pink-500' },
+                { title: 'Git & GitHub', desc: 'Mengatur riwayat perubahan kode (Version Control).', icon: 'fa-brands fa-github text-slate-800' },
+                { title: 'Canva & CapCut', desc: 'Pembuatan aset grafis kreatif pendukung media.', icon: 'fa-solid fa-wand-magic-sparkles text-indigo-500' }
+            ]
+        };
+
+        function switchSkill(type) {
+            document.querySelectorAll('.skill-tab').forEach(btn => btn.classList.remove('active', 'bg-blue-600', 'text-white'));
+            document.getElementById(`tab-${type}`).classList.add('active');
+            
+            const container = document.getElementById('skill-content');
+            container.innerHTML = '';
+            
+            skillsData[type].forEach(item => {
+                container.innerHTML += `
+                    <div class="p-5 bg-white border-2 border-slate-900 rounded-xl shadow-[4px_4px_0px_#0f172a] flex items-start gap-4">
+                        <div class="text-3xl pt-1"><i class="${item.icon}"></i></div>
+                        <div>
+                            <h4 class="font-bold text-base text-slate-900">${item.title}</h4>
+                            <p class="text-xs text-slate-500 mt-1 leading-relaxed">${item.desc}</p>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+        // Tampilkan data tech stack pertama kali dimuat
+        switchSkill('tech');
+
+        // 3. Logika Penggeser Slider Proyek (Carousel)
+        let currentSlide = 0;
+        function moveSlide(direction) {
+            const slider = document.getElementById('project-slider');
+            const cards = slider.children;
+            const cardWidth = cards[0].offsetWidth + 20; // Lebar kartu ditambah jarak gap (20px)
+            const maxSlides = cards.length - Math.floor(slider.parentElement.offsetWidth / cardWidth);
+            
+            currentSlide += direction;
+            if (currentSlide < 0) currentSlide = 0;
+            if (currentSlide > maxSlides) currentSlide = maxSlides;
+            
+            slider.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
+        }
+
+        // 4. Deteksi Navigasi Aktif Mengikuti Posisi Layar (ScrollSpy)
+        window.addEventListener('scroll', () => {
+            let current = '';
+            document.querySelectorAll('section').forEach(sec => {
+                if (pageYOffset >= (sec.offsetTop - 150)) current = sec.getAttribute('id');
+            });
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('text-blue-600', 'font-bold');
+                if (link.getAttribute('href') === `#${current}`) link.classList.add('text-blue-600', 'font-bold');
+            });
+        });
+    </script>
+</body>
+</html>
